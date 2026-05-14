@@ -1,0 +1,929 @@
+<!DOCTYPE html>
+<html lang="en" style="--announcement-height: 41px;">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dollar-Backed Debit Card for Expats in Mexico & Colombia | 0.3% FX | FitalMx</title>
+  <meta name="description" content="Spend your dollars in Mexico and Colombia at the institutional exchange rate. 0.3% flat FX fee. No foreign transaction fee. Visa/Mastercard. 1:1 USD backing. Licensed SOFOM ENR + VASP.">
+  <meta name="keywords" content="expat debit card Mexico, dollar card Colombia, USD debit card LATAM, expat banking Mexico, digital nomad card, foreign transaction fee free, institutional exchange rate, FitalMx card, dollar spending card, expat finance Mexico">
+  <meta name="theme-color" content="#E8566D">
+  <style>
+    /* Design Tokens */
+    :root {
+      --mag: #E84A9A;
+      --mag-dark: #C93D5E;
+      --mag-glow: rgba(232, 74, 154, 0.20);
+      --mag-dim: rgba(232, 74, 154, 0.08);
+      --gradient-primary: linear-gradient(135deg, #F08C7A 0%, #E84A9A 50%, #E8566D 100%);
+      --gradient-teal: linear-gradient(135deg, #F08C7A, #F5A062);
+      --verde: #E8566D;
+      --verde-dark: #C93D5E;
+      --verde-glow: rgba(232, 86, 109, 0.15);
+      --verde-dim: rgba(232, 86, 109, 0.06);
+      --amar: #F5A062;
+      --amar-dark: #E8566D;
+      --amar-light: #F5B87A;
+      --amar-glow: rgba(245, 160, 98, 0.15);
+      --amar-dim: rgba(245, 160, 98, 0.06);
+      --rosa: #E84A9A;
+      --rosa-dark: #C93D5E;
+      --rosa-glow: rgba(232, 74, 154, 0.15);
+      --azul: #F08C7A;
+      --azul-dark: #E8566D;
+      --azul-glow: rgba(240, 140, 122, 0.15);
+      --nar: #F08C7A;
+      --nar-light: #F5B87A;
+
+      --bg: #FFFFFF;
+      --bg-alt: #F8F9FB;
+      --bg-dark: #111827;
+      --bg-dark-alt: #1F2937;
+      --bg-dark-card: #FFFFFF;
+
+      --text: #111827;
+      --text-secondary: #6B7280;
+      --text-light: #9CA3AF;
+      --text-muted: #9CA3AF;
+      --text-on-dark: #FFFFFF;
+      --text-on-dark-secondary: rgba(255, 255, 255, 0.7);
+
+      --glass: rgba(15, 33, 51, 0.03);
+      --glass-hover: rgba(15, 33, 51, 0.06);
+      --glass-border: rgba(0, 0, 0, 0.08);
+      --glass-border-hover: rgba(15, 33, 51, 0.14);
+      --glass-blur: 20px;
+      --glass-saturate: 1.6;
+
+      --radius: 16px;
+      --radius-sm: 8px;
+      --radius-md: 12px;
+      --radius-lg: 20px;
+      --radius-xl: 32px;
+      --radius-full: 9999px;
+      --radius-pill: 50px;
+
+      --shadow: 0 4px 24px rgba(15, 33, 51, 0.06);
+      --shadow-lg: 0 8px 48px rgba(15, 33, 51, 0.09);
+      --shadow-xl: 0 24px 64px rgba(15, 33, 51, 0.12);
+      --shadow-glow: 0 0 40px rgba(232, 86, 109, 0.12);
+      --shadow-card: 0 2px 12px rgba(15, 33, 51, 0.05);
+      --shadow-card-hover: 0 0 0 1px rgba(232, 86, 109, 0.12), 0 16px 48px rgba(15, 33, 51, 0.1);
+
+      --font-display: 'Inter', system-ui, -apple-system, sans-serif;
+      --font-body: 'Inter', system-ui, -apple-system, sans-serif;
+      --font-mono: 'IBM Plex Mono', monospace;
+
+      --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+      --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+      --ease-smooth: cubic-bezier(0.22, 0.61, 0.36, 1);
+      --transition-fast: 150ms var(--ease-out);
+      --transition: 300ms var(--ease-out);
+      --transition-slow: 500ms var(--ease-out);
+      --transition-spring: 400ms var(--ease-spring);
+
+      --z-behind: -1;
+      --z-base: 0;
+      --z-announcement: 90;
+      --z-nav: 100;
+      --z-overlay: 200;
+      --z-modal: 300;
+      --z-toast: 400;
+      --z-cursor: 500;
+      --z-progress: 9998;
+      --z-noise: 9999;
+
+      --space-xs: 4px;
+      --space-sm: 8px;
+      --space-md: 16px;
+      --space-lg: 24px;
+      --space-xl: 32px;
+      --space-2xl: 48px;
+      --space-3xl: 64px;
+      --space-4xl: 96px;
+      --space-5xl: 128px;
+    }
+
+    /* Global Resets */
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+      text-rendering: optimizeLegibility;
+      font-size: 16px;
+      line-height: 1.6;
+    }
+
+    body {
+      font-family: var(--font-body);
+      color: var(--text);
+      background-color: var(--bg);
+      overflow-x: hidden;
+      min-height: 100vh;
+      position: relative;
+    }
+
+    img, svg { display: block; max-width: 100%; height: auto; }
+    a { color: inherit; text-decoration: none; }
+    button { font-family: inherit; cursor: pointer; border: none; background: none; }
+    ul, ol { list-style: none; }
+
+    /* UI Overlays */
+    .scroll-progress {
+      position: fixed;
+      top: 0;
+      left: 0;
+      height: 3px;
+      background: linear-gradient(90deg, var(--azul), var(--verde), var(--rosa), var(--amar));
+      z-index: var(--z-progress);
+      transform-origin: left;
+      transform: scaleX(0);
+      will-change: transform;
+    }
+
+    .cursor-glow {
+      position: fixed;
+      width: 600px;
+      height: 600px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(232, 86, 109, 0.04) 0%, rgba(232, 86, 109, 0.015) 30%, transparent 70%);
+      pointer-events: none;
+      z-index: var(--z-behind);
+      transform: translate(-50%, -50%);
+      opacity: 0;
+    }
+
+    /* Typography */
+    h1, h2, h3, h4, h5, h6 {
+      font-family: var(--font-display);
+      font-weight: 700;
+      line-height: 1.12;
+      letter-spacing: -0.025em;
+      color: var(--text);
+    }
+
+    h1 { font-size: clamp(2.5rem, 5vw + 1rem, 4.25rem); letter-spacing: -0.035em; }
+    h2 { font-size: clamp(2rem, 4vw + 0.5rem, 3.25rem); letter-spacing: -0.03em; }
+    h3 { font-size: clamp(1.25rem, 2vw + 0.5rem, 1.75rem); }
+    h4 { font-size: 1.25rem; }
+
+    p {
+      font-size: 1rem;
+      line-height: 1.7;
+      color: var(--text-secondary);
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 24px;
+      width: 100%;
+    }
+
+    .section {
+      padding: 80px 0;
+      position: relative;
+      overflow: hidden;
+    }
+
+    @media (min-width: 640px) {
+      .section {
+        padding: 96px 0;
+      }
+    }
+
+    @media (min-width: 1024px) {
+      .section {
+        padding: 120px 0;
+      }
+    }
+
+    @media (min-width: 1280px) {
+      .section {
+        padding: 140px 0;
+      }
+      .container {
+        max-width: 1400px;
+        padding: 0 32px;
+      }
+    }
+
+    /* Components */
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 16px;
+      font-size: 0.813rem;
+      font-weight: 600;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      color: var(--amar-dark);
+      background: rgba(245, 160, 98, 0.08);
+      border: 1px solid rgba(245, 160, 98, 0.2);
+      border-radius: var(--radius-full);
+      margin-bottom: 16px;
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      transition: all var(--transition);
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 12px 28px;
+      font-family: var(--font-body);
+      font-size: 0.875rem;
+      font-weight: 600;
+      line-height: 1;
+      border-radius: var(--radius-pill);
+      transition: transform 0.2s var(--ease-spring), box-shadow var(--transition), background var(--transition);
+      white-space: nowrap;
+      cursor: pointer;
+      border: none;
+      text-decoration: none;
+      position: relative;
+      isolation: isolate;
+      touch-action: manipulation;
+    }
+
+    .btn-primary {
+      background: var(--gradient-primary);
+      color: #FFFFFF;
+      position: relative;
+      overflow: hidden;
+      box-shadow: 0 4px 24px rgba(232, 86, 109, 0.25), 0 1px 0 rgba(255, 255, 255, 0.2) inset;
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 32px rgba(232, 86, 109, 0.35);
+    }
+
+    .btn-whatsapp {
+      background: #25D366;
+      color: #fff;
+      box-shadow: 0 4px 16px rgba(37, 211, 102, 0.3);
+    }
+
+    .btn-whatsapp:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 24px rgba(37, 211, 102, 0.4);
+    }
+
+    .skip-nav {
+      position: absolute;
+      top: -100px;
+      left: 16px;
+      z-index: 9999;
+      padding: 12px 24px;
+      background: var(--amar);
+      color: #111827;
+      border-radius: var(--radius-sm);
+      font-weight: 600;
+      transition: top 0.2s;
+    }
+
+    .skip-nav:focus {
+      top: 16px;
+    }
+
+    /* Announcement */
+    .announcement {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: calc(var(--z-nav) + 1);
+      background: linear-gradient(270deg, #E8566D 0%, #D4456B 30%, #E84A9A 60%, #F08C7A 100%);
+      color: #FFFFFF;
+      padding: 10px 24px;
+      text-align: center;
+      font-size: 0.813rem;
+      font-weight: 500;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+    }
+
+    .announcement a {
+      font-weight: 700;
+      text-decoration: underline;
+      text-underline-offset: 2px;
+    }
+
+    .announcement-dismiss {
+      position: absolute;
+      right: 12px;
+      top: 50%;
+      transform: translateY(-50%);
+      color: rgba(17, 24, 39, 0.5);
+      font-size: 1.25rem;
+      line-height: 1;
+      cursor: pointer;
+      padding: 4px;
+      transition: color 0.2s, transform 0.2s;
+    }
+
+    /* Navigation */
+    .nav {
+      position: fixed;
+      top: var(--announcement-height, 38px);
+      left: 0;
+      right: 0;
+      z-index: 100;
+      padding: 20px 24px;
+      background: transparent;
+      border-bottom: 1px solid transparent;
+      transition: all 0.4s ease;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .nav-logo {
+      font-family: var(--font-display);
+      font-size: 1.5rem;
+      font-weight: 800;
+      color: var(--text);
+      transition: color 0.3s;
+    }
+
+    .nav-left {
+      display: flex;
+      align-items: center;
+      gap: 32px;
+    }
+
+    .nav-links {
+      display: none;
+      align-items: center;
+      gap: 36px;
+      list-style: none;
+    }
+
+    @media (min-width: 1024px) {
+      .nav-links {
+        display: flex;
+      }
+    }
+
+    .nav-links a {
+      color: rgba(255, 255, 255, 0.85);
+      font-size: 14px;
+      font-weight: 500;
+      transition: color 0.3s;
+    }
+
+    .nav-right {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .lang-toggle {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 6px 12px;
+      font-family: var(--font-mono);
+      font-size: 0.75rem;
+      font-weight: 600;
+      letter-spacing: 0.05em;
+      color: rgba(255, 255, 255, 0.85);
+      border: 1px solid rgba(255, 255, 255, 0.3);
+      border-radius: var(--radius-full);
+      transition: color var(--transition), border-color var(--transition), background var(--transition);
+      cursor: pointer;
+    }
+
+    .nav-mobile-toggle {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 44px;
+      height: 44px;
+      border-radius: var(--radius-sm);
+      font-size: 1.5rem;
+      transition: background 0.2s;
+    }
+
+    @media (min-width: 1024px) {
+      .nav-mobile-toggle {
+        display: none;
+      }
+    }
+
+    .nav-mobile-menu {
+      display: none;
+      flex-direction: column;
+      gap: 0;
+      padding: 8px 24px 20px;
+      background: rgba(255, 255, 255, 0.97);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      border-bottom: 1px solid rgba(0, 0, 0, 0.06);
+    }
+
+    /* Hero Section */
+    .hero {
+      position: relative;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      overflow: hidden;
+      background: #000;
+    }
+
+    .hero-bg {
+      position: absolute;
+      inset: 0;
+      z-index: 0;
+      overflow: hidden;
+    }
+
+    .hero-video {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      min-width: 100%;
+      min-height: 100%;
+      transform: translate(-50%, -50%);
+      object-fit: cover;
+    }
+
+    .hero-overlay {
+      position: absolute;
+      inset: 0;
+      z-index: 1;
+      background:
+        linear-gradient(135deg, rgba(232, 86, 109, 0.25) 0%, rgba(0, 0, 0, 0.55) 40%, rgba(232, 74, 154, 0.15) 100%),
+        linear-gradient(180deg, rgba(0, 0, 0, 0.5) 0%, rgba(0, 0, 0, 0.2) 50%, rgba(0, 0, 0, 0.6) 100%);
+    }
+
+    .hero-inner {
+      position: relative;
+      z-index: 2;
+      display: flex;
+      align-items: center;
+      padding-top: 120px;
+      padding-bottom: 80px;
+      min-height: 100vh;
+      width: 100%;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding-left: 24px;
+      padding-right: 24px;
+    }
+
+    .hero-content {
+      max-width: 600px;
+      color: #fff;
+    }
+
+    .hero h1, .hero-title {
+      color: #fff;
+      margin-bottom: 20px;
+    }
+
+    .hero p, .hero-sub {
+      font-size: 17px;
+      line-height: 1.7;
+      color: rgba(255, 255, 255, 0.8);
+      max-width: 520px;
+      margin-bottom: 36px;
+    }
+
+    .hero-ctas {
+      display: flex;
+      gap: 16px;
+      flex-wrap: wrap;
+      margin-bottom: 48px;
+    }
+
+    .hero-stats {
+      display: flex;
+      gap: 28px;
+      flex-wrap: wrap;
+    }
+
+    .hero-stat-value {
+      font-family: var(--font-mono);
+      font-size: 1.75rem;
+      font-weight: 800;
+      line-height: 1;
+    }
+
+    .hero-stat-label {
+      font-size: 0.875rem;
+      color: rgba(255, 255, 255, 0.7);
+      margin-top: 8px;
+    }
+
+    /* FAQ Section */
+    .faq-list {
+      max-width: 800px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .faq-item {
+      border: 1px solid rgba(17, 24, 39, 0.06);
+      border-radius: var(--radius-sm);
+      overflow: hidden;
+      transition: box-shadow var(--transition), border-color var(--transition);
+    }
+
+    .faq-item:hover {
+      box-shadow: var(--shadow-card-hover);
+    }
+
+    .faq-item-summary {
+      padding: 20px 24px;
+      font-weight: 600;
+      font-size: 1.05rem;
+      min-height: 56px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      cursor: pointer;
+      background: transparent;
+      width: 100%;
+      border: none;
+      text-align: left;
+      font-family: inherit;
+      color: var(--text);
+      transition: background var(--transition);
+    }
+
+    .faq-item-summary:hover {
+      background: rgba(17, 24, 39, 0.02);
+    }
+
+    .faq-item-summary::after {
+      content: '▼';
+      font-size: 0.75rem;
+      color: var(--text-light);
+      transition: transform var(--transition);
+      will-change: transform;
+    }
+
+    .faq-item[open] .faq-item-summary::after {
+      transform: rotate(180deg);
+    }
+
+    .faq-item-content {
+      padding: 0 24px 20px;
+      color: var(--text-secondary);
+      line-height: 1.7;
+    }
+
+    /* Footer */
+    .footer {
+      background-color: var(--bg-dark);
+      color: var(--text-on-dark);
+      padding: 80px 24px 40px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .footer-grid {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 48px;
+      margin-bottom: 60px;
+    }
+
+    @media (min-width: 640px) {
+      .footer-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (min-width: 1024px) {
+      .footer-grid {
+        grid-template-columns: 2fr 1fr 1fr 1fr;
+      }
+    }
+
+    .footer-column h3 {
+      color: var(--text-on-dark);
+      margin-bottom: 20px;
+      font-size: 1rem;
+    }
+
+    .footer-column ul li {
+      margin-bottom: 12px;
+    }
+
+    .footer-column a {
+      color: var(--text-on-dark-secondary);
+      font-size: 0.875rem;
+      transition: color var(--transition);
+    }
+
+    .footer-column a:hover {
+      color: var(--text-on-dark);
+    }
+
+    .footer-bottom {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding-top: 40px;
+      border-top: 1px solid rgba(255, 255, 255, 0.1);
+      font-size: 0.813rem;
+      color: var(--text-on-dark-secondary);
+      text-align: center;
+    }
+
+    /* WhatsApp Button */
+    .wa-float {
+      position: fixed;
+      bottom: calc(24px + env(safe-area-inset-bottom));
+      right: 24px;
+      z-index: var(--z-overlay);
+      width: 56px;
+      height: 56px;
+      border-radius: 50%;
+      background: #25D366;
+      color: #fff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 4px 16px rgba(37, 211, 102, 0.4), 0 0 0 0 rgba(37, 211, 102, 0.3);
+      transition: transform 0.2s var(--ease-spring), box-shadow 0.3s var(--ease-out);
+      cursor: pointer;
+      touch-action: manipulation;
+      font-size: 1.5rem;
+    }
+
+    .wa-float:hover {
+      transform: scale(1.1);
+    }
+
+    /* Layout Utilities */
+    .section-title {
+      font-size: clamp(2rem, 4vw + 0.5rem, 3.25rem);
+      color: var(--text);
+      margin-bottom: 20px;
+    }
+
+    .section-subtitle {
+      font-size: 1.1rem;
+      color: var(--text-secondary);
+      line-height: 1.7;
+      max-width: 600px;
+    }
+  </style>
+</head>
+<body data-funnel-step="step-1-landing">
+  <div class="scroll-progress" id="scroll-progress"></div>
+  <div class="cursor-glow" id="cursor-glow"></div>
+
+  <a href="#main-content" class="skip-nav">Skip to main content</a>
+
+  <!-- Announcement -->
+  <div class="announcement" data-track-section="announcement">
+    <span>Now in Mexico AND Colombia — spend your dollars at the real rate.</span>
+    <a href="#calculator-section">See the math →</a>
+    <button class="announcement-dismiss" id="dismiss-announcement" aria-label="Dismiss">✕</button>
+  </div>
+
+  <!-- Navigation -->
+  <nav id="main-nav" class="nav">
+    <div class="nav-left">
+      <a href="/" class="nav-logo">FitalMx</a>
+      <ul class="nav-links">
+        <li><a href="#calculator-section">Calculator</a></li>
+        <li><a href="#how-it-works">How it works</a></li>
+        <li><a href="#pricing">Pricing</a></li>
+        <li><a href="#faq">FAQ</a></li>
+      </ul>
+    </div>
+    <div class="nav-right">
+      <button class="lang-toggle">ES</button>
+      <button class="btn btn-primary">Apply Now</button>
+      <button class="nav-mobile-toggle" aria-label="Toggle menu">☰</button>
+    </div>
+  </nav>
+
+  <!-- Main Content -->
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="hero section" id="hero">
+      <div class="hero-bg">
+        <div class="hero-overlay"></div>
+      </div>
+      <div class="hero-inner">
+        <div class="hero-content">
+          <span class="badge">DOLLAR-BACKED DEBIT CARD</span>
+          <h1 class="hero-title">Your dollar arrives complete. In Mexico City.</h1>
+          <p class="hero-sub">FitalMx is the card for Americans living in Latin America who demand better money movement. Spend dollars at the real exchange rate, every time.</p>
+          <div class="hero-ctas">
+            <button class="btn btn-primary">See How Much You Keep</button>
+            <a href="https://wa.me/15557908850" class="btn btn-whatsapp">💬 Chat With Us</a>
+          </div>
+          <div class="hero-stats">
+            <div>
+              <div class="hero-stat-value">$1 USD</div>
+              <div class="hero-stat-label">Always $1 USD</div>
+            </div>
+            <div>
+              <div class="hero-stat-value">0%</div>
+              <div class="hero-stat-label">Value you lose</div>
+            </div>
+            <div>
+              <div class="hero-stat-value">2</div>
+              <div class="hero-stat-label">Active corridors</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Problem Section -->
+    <section class="section" id="problem" style="background: #FFFFFF;">
+      <div class="container">
+        <span class="badge">THE PROBLEM</span>
+        <h2 class="section-title">You're paying 5-7% to spend your own money</h2>
+        <p class="section-subtitle">American expats in Mexico and Colombia are losing thousands per year to hidden FX fees and unfavorable rates. It's not an accident—it's the system.</p>
+      </div>
+    </section>
+
+    <!-- Calculator Section -->
+    <section class="section" id="calculator-section" style="background: #FFFBF0;">
+      <div class="container">
+        <span class="badge">FX CALCULATOR</span>
+        <h2 class="section-title">See how much you're actually losing</h2>
+        <p class="section-subtitle">Enter your monthly spending to see the real cost difference.</p>
+      </div>
+    </section>
+
+    <!-- Trust Section -->
+    <section class="section" id="trust" style="background: #FFFFFF;">
+      <div class="container">
+        <span class="badge">TRUST & SECURITY</span>
+        <h2 class="section-title">Licensed, regulated, and audited</h2>
+        <p class="section-subtitle">We're SOFOM ENR and VASP licensed. Your dollars are 1:1 backed. Every transaction is audited.</p>
+      </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="section" id="faq" style="background: #FFFFFF;">
+      <div class="container">
+        <span class="badge">FREQUENTLY ASKED QUESTIONS</span>
+        <h2 class="section-title">Your questions answered</h2>
+        <div class="faq-list">
+          <div class="faq-item">
+            <button class="faq-item-summary">How is FitalMx different from a regular debit card?</button>
+            <div class="faq-item-content">FitalMx holds your dollars 1:1 and converts at the institutional mid-market rate with a flat 0.3% fee. Traditional banks charge 2-4% in hidden markups.</div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-item-summary">Where can I use the card?</button>
+            <div class="faq-item-content">Anywhere that accepts Visa/Mastercard in Mexico and Colombia. ATMs, stores, online—it works like a regular debit card.</div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-item-summary">What are the fees?</button>
+            <div class="faq-item-content">One flat 0.3% FX fee. No monthly fees, no foreign transaction fees, no ATM fees. That's it.</div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-item-summary">How do I apply?</button>
+            <div class="faq-item-content">Fill out our form with your basic info and we'll walk you through the rest. Takes about 10 minutes.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Final CTA Section -->
+    <section class="section" id="final-cta" style="background: linear-gradient(135deg, #E8566D 0%, #C93D5E 55%, #9B1348 100%);">
+      <div class="container" style="text-align: center; color: white;">
+        <span class="badge" style="color: #F5A062; background: rgba(245, 160, 98, 0.1); border-color: rgba(245, 160, 98, 0.2); margin-left: auto; margin-right: auto; display: inline-flex;">READY?</span>
+        <h2 class="section-title" style="color: white;">Stop losing money on exchange rates</h2>
+        <p class="section-subtitle" style="color: rgba(255, 255, 255, 0.9); margin-left: auto; margin-right: auto;">Join thousands of expats who've switched to FitalMx and kept more of their money.</p>
+        <div style="display: flex; gap: 16px; justify-content: center; flex-wrap: wrap; margin-top: 36px;">
+          <button class="btn" style="background: white; color: #E8566D; font-weight: 600;">Apply for the Card</button>
+          <a href="https://wa.me/15557908850" class="btn" style="background: transparent; color: white; border: 2px solid white;">💬 Chat With Us First</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-grid">
+      <div class="footer-column">
+        <h3 style="color: white; font-size: 1.25rem; margin-bottom: 16px;">FitalMx</h3>
+        <p style="font-size: 0.875rem; color: rgba(255, 255, 255, 0.6); margin-bottom: 16px;">Licensed SOFOM ENR & VASP. Your dollars are always 1:1 backed.</p>
+      </div>
+      <div class="footer-column">
+        <h3>Product</h3>
+        <ul>
+          <li><a href="#calculator-section">Calculator</a></li>
+          <li><a href="#how-it-works">How it works</a></li>
+          <li><a href="#pricing">Pricing</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+      </div>
+      <div class="footer-column">
+        <h3>Company</h3>
+        <ul>
+          <li><a href="#">About</a></li>
+          <li><a href="#">Blog</a></li>
+          <li><a href="#">Careers</a></li>
+          <li><a href="#">Press</a></li>
+        </ul>
+      </div>
+      <div class="footer-column">
+        <h3>Legal</h3>
+        <ul>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Terms of Service</a></li>
+          <li><a href="#">Disclosures</a></li>
+          <li><a href="https://wa.me/15557908850">Support</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2024 FitalMx. All rights reserved. Market Finganas S.A.P.I. de C.V.</p>
+    </div>
+  </footer>
+
+  <!-- WhatsApp Floating Button -->
+  <a href="https://wa.me/15557908850" class="wa-float" id="wa-float" title="Contact via WhatsApp">💬</a>
+
+  <!-- Scripts -->
+  <script>
+    // Scroll progress bar
+    const scrollProgress = document.getElementById('scroll-progress');
+    window.addEventListener('scroll', () => {
+      const windowHeight = document.documentElement.scrollHeight - window.innerHeight;
+      const scrolled = window.scrollY / windowHeight;
+      scrollProgress.style.transform = `scaleX(${scrolled})`;
+    });
+
+    // Cursor glow effect
+    const cursorGlow = document.getElementById('cursor-glow');
+    document.addEventListener('mousemove', (e) => {
+      cursorGlow.style.left = e.clientX + 'px';
+      cursorGlow.style.top = e.clientY + 'px';
+      cursorGlow.style.opacity = '1';
+    });
+
+    document.addEventListener('mouseleave', () => {
+      cursorGlow.style.opacity = '0';
+    });
+
+    // Announcement dismiss
+    const dismissBtn = document.getElementById('dismiss-announcement');
+    const announcement = document.querySelector('.announcement');
+    dismissBtn?.addEventListener('click', () => {
+      announcement.style.display = 'none';
+      document.documentElement.style.setProperty('--announcement-height', '0px');
+      document.querySelector('.nav').style.top = '0';
+    });
+
+    // Mobile menu toggle
+    const mobileToggle = document.querySelector('.nav-mobile-toggle');
+    const mobileMenu = document.querySelector('.nav-mobile-menu');
+    mobileToggle?.addEventListener('click', () => {
+      mobileMenu?.style.display = mobileMenu.style.display === 'flex' ? 'none' : 'flex';
+    });
+
+    // FAQ accordion
+    document.querySelectorAll('.faq-item-summary').forEach(summary => {
+      summary.addEventListener('click', (e) => {
+        const item = e.currentTarget.parentElement;
+        item.open = !item.open;
+      });
+    });
+
+    // Smooth scroll links
+    document.querySelectorAll('a[href^="#"]').forEach(link => {
+      link.addEventListener('click', (e) => {
+        const href = link.getAttribute('href');
+        if (href !== '#') {
+          e.preventDefault();
+          const target = document.querySelector(href);
+          if (target) {
+            target.scrollIntoView({ behavior: 'smooth' });
+          }
+        }
+      });
+    });
+  </script>
+</body>
+</html>
